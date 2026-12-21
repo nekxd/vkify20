@@ -109,3 +109,87 @@ button:focus-visible,
         transform: none;
     }
 }
+
+/* =========================================================================
+   Шапка (как на скрине текущего vk.ru): высота 48px, плотный ряд элементов,
+   поиск-пилюля, иконки без подложки, аватар с шевроном справа.
+   Фон поиска и логотип не трогаем — они заданы в vk2020-v4.css.
+   ========================================================================= */
+
+.page_header {
+    background: #ffffff;
+    border-bottom: 1px solid #e7e8ec;
+}
+
+.dark-mode .page_header {
+    background: #1c1c1c;
+    border-bottom: 1px solid #262626;
+}
+
+.page_header_inner {
+    height: 48px;
+    display: flex;
+    align-items: center;
+}
+
+.home_button {
+    height: 48px;
+    display: flex;
+    align-items: center;
+}
+
+@media (min-width: 661px) {
+    .page_header .home_search {
+        width: 230px;
+        margin-left: 4px;
+    }
+
+    .page_header .home_search #search_and_one_more_wrapper {
+        width: 100%;
+    }
+}
+
+/* Иконки шапки: без подложки, мягкий hover, как в vk.ru */
+.home_navigation .top_nav_btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease;
+}
+
+.home_navigation .top_nav_btn:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.dark-mode .home_navigation .top_nav_btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Аватар пользователя: круг 32px и шеврон справа */
+.end_navigation #userMenuTrigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.end_navigation #userMenuAvatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home_navigation .top_nav_btn {
+        transition: none;
+    }
+}
+
+/* Тёмная тема: на тёмном фоне тени карточек не видны — убираем */
+.dark-mode .post,
+.dark-mode .page_block {
+    box-shadow: none;
+}
