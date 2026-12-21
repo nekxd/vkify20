@@ -193,3 +193,66 @@ button:focus-visible,
 .dark-mode .page_block {
     box-shadow: none;
 }
+
+/* =========================================================================
+   Меню пользователя (аватар в шапке): тёмная панель, скругления 12px,
+   пункты с иконками, как на скрине vk.ru.
+   ========================================================================= */
+
+#userMenuTooltip.ui_actions_menu {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    border: none;
+}
+
+.dark-mode #userMenuTooltip.ui_actions_menu {
+    background: #242628;
+    color: #e1e3e6;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================================================
+   Плеер в шапке (top_audio_player): пилюля с кнопками и названием трека
+   ========================================================================= */
+
+.top_audio_player {
+    border-radius: 10px;
+}
+
+.dark-mode .top_audio_player {
+    background: #242628;
+}
+
+.top_audio_player_btn {
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+}
+
+.top_audio_player_btn:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.dark-mode .top_audio_player_btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================================================
+   Плавающее окно чата (fastchats): тёмная карточка 12px, шапка, пузыри
+   ========================================================================= */
+
+.fc_chat_box {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode .fc_chat_box {
+    background: #242628;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+.dark-mode .fc_chat_box .fc_msg_bubble,
+.dark-mode .fc_chat_box .fc_msg_text {
+    border-radius: 14px;
+}
